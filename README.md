@@ -11,7 +11,7 @@
       </a>
     </td>
     <td width="460" align="center">
-      <img src="desk.jpg" width="440" alt="Desk setup with laptop, headphones and a book">
+      <img src="desk.jpg.jpeg" width="440" alt="Desk setup with laptop, headphones and a book">
     </td>
   </tr>
 </table>
