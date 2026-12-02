@@ -55,3 +55,5 @@ More projects coming soon.
 
 Sohag, Egypt
 [LinkedIn](https://www.linkedin.com/in/alaa-zake)
+
+| [javascript-practice](https://github.com/alaa-zaki-dev/javascript-practice) | JavaScript basics: strings, arrays, functions and nested arrays | JavaScript |
