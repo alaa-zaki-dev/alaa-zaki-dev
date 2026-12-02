@@ -1,16 +1,20 @@
-<h1 align="center">Alaa Zaki</h1>
-
-<p align="center">
-  <b>Aspiring Software Developer</b> | C++ · JavaScript · Web<br>
-  Faculty of Science, Sohag University, Egypt
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/alaa-zake">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=alaa-zaki-dev&label=Profile%20views&color=0e75b6&style=for-the-badge" alt="Profile views">
-</p>
+<table>
+  <tr>
+    <td valign="middle">
+      <h1>Alaa Zaki</h1>
+      <b>Aspiring Software Developer</b><br>
+      C++ · JavaScript · Web<br><br>
+      Faculty of Science, Sohag University, Egypt
+      <br><br>
+      <a href="https://www.linkedin.com/in/alaa-zake">
+        <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+      </a>
+    </td>
+    <td width="460" align="center">
+      <img src="desk.jpg" width="440" alt="Desk setup with laptop, headphones and a book">
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -46,9 +50,6 @@
 | [Cpp](https://github.com/alaa-zaki-dev/Cpp) | C++ practice, including a `BankAccount` class | C++ |
 
 More projects coming soon.
-
-## GitHub Stats
-
 
 ## Contact
 
