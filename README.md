@@ -49,10 +49,6 @@ More projects coming soon.
 
 ## GitHub Stats
 
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=alaa-zaki-dev&show_icons=true&theme=dark&hide_border=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alaa-zaki-dev&layout=compact&theme=dark&hide_border=true" alt="Top languages">
-</p>
 
 ## Contact
 
